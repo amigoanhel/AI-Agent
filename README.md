@@ -40,7 +40,34 @@ Autonomous AI assistant with support for local and cloud LLM models
 Everything works **locally** by default — your data never leaves your computer (unless you connect cloud models).
 
 ## Architecture
-*(архитектура осталась без изменений — ASCII-диаграмма та же)*
+```
+┌─────────────────────────────────────────────────────────┐
+│                    Docker Compose                        │
+│                                                         │
+│  ┌──────────────┐  ┌──────────────┐  ┌───────────────┐ │
+│  │   AI Agent   │  │  Processor   │  │   SearXNG     │ │
+│  │   Next.js    │──│   Python     │  │   Поиск       │ │
+│  │   :3000      │  │   :8000      │  │   :8080       │ │
+│  └──────┬───────┘  └──────────────┘  └───────────────┘ │
+│         │                                                 │
+│  ┌──────▼───────┐  ┌──────────────┐                      │
+│  │   SQLite     │  │  Host Agent  │                      │
+│  │   (DB)       │  │  :9000       │◄── Хост-машина     │
+│  └──────────────┘  └──────────────┘                      │
+│                                                         │
+└──────────────────────┬──────────────────────────────────┘
+                       │ host.docker.internal
+              ┌────────▼────────┐
+              │     Ollama      │
+              │   :11434        │
+              └────────┬────────┘
+                       │
+              ┌────────▼────────┐
+              │  Облачные API   │
+              │  OpenAI / Groq  │
+              │  Anthropic etc  │
+              └─────────────────┘
+```
 
 ## Features
 
