@@ -109,7 +109,7 @@ This project is developed with love and enthusiasm. If AI Agent has become usefu
 
 🌐 TON (Toncoin)
 
-Wallet address:textUQC4TMAwvLE6UzUKAysKrLyEoaC5xMvQ9vc1Bb3z1f2zMdEq
+Wallet UQC4TMAwvLE6UzUKAysKrLyEoaC5xMvQ9vc1Bb3z1f2zMdEq
 
 📱 Telegram
 
