@@ -1,3 +1,4 @@
+
 # AI-Agent
 Autonomous AI assistant with support for local and cloud LLM models
 <div align="center">
@@ -74,6 +75,28 @@ Everything works **locally** by default — your data never leaves your computer
 *(Остальные разделы — Crypto, Interview Mode, Agent Cycle — переведены аналогично оригиналу)*
 
 ---
+Support and Donation
+This project is developed with love and enthusiasm. If AI Agent has become useful to you and you want to support its development and testing on more powerful models, you can make a donation 💛
+💰 Donation Methods
+
+🌐 TON (Toncoin)
+
+Wallet address:textUQC4TMAwvLE6UzUKAysKrLyEoaC5xMvQ9vc1Bb3z1f2zMdEq
+
+📱 Telegram
+
+@amigoanhel — write me directly
+
+
+Why support the project?
+Your donations help:
+
+Test more powerful and "smarter" models
+Improve stability and add new features
+Cover server and development costs
+
+Even a small amount is a big help and motivation to continue development.
+----
 
 ## Quick Installation
 
