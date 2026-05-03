@@ -42,18 +42,18 @@ Everything works **locally** by default — your data never leaves your computer
 ## Architecture
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                    Docker Compose                        │
+│                    Docker Compose                       │
 │                                                         │
-│  ┌──────────────┐  ┌──────────────┐  ┌───────────────┐ │
-│  │   AI Agent   │  │  Processor   │  │   SearXNG     │ │
-│  │   Next.js    │──│   Python     │  │   Поиск       │ │
-│  │   :3000      │  │   :8000      │  │   :8080       │ │
-│  └──────┬───────┘  └──────────────┘  └───────────────┘ │
-│         │                                                 │
-│  ┌──────▼───────┐  ┌──────────────┐                      │
-│  │   SQLite     │  │  Host Agent  │                      │
-│  │   (DB)       │  │  :9000       │◄── Хост-машина     │
-│  └──────────────┘  └──────────────┘                      │
+│  ┌──────────────┐  ┌──────────────┐  ┌───────────────┐  │
+│  │   AI Agent   │  │  Processor   │  │   SearXNG     │  │
+│  │   Next.js    │──│   Python     │  │   Search      │  │
+│  │   :3000      │  │   :8000      │  │   :8080       │  │
+│  └──────┬───────┘  └──────────────┘  └───────────────┘  │
+│         │                                               │
+│  ┌──────▼───────┐  ┌──────────────┐                     │
+│  │   SQLite     │  │  Host Agent  │                     │
+│  │   (DB)       │  │  :9000       │◄── Host-PC          │
+│  └──────────────┘  └──────────────┘                     │
 │                                                         │
 └──────────────────────┬──────────────────────────────────┘
                        │ host.docker.internal
@@ -63,7 +63,7 @@ Everything works **locally** by default — your data never leaves your computer
               └────────┬────────┘
                        │
               ┌────────▼────────┐
-              │  Облачные API   │
+              │  Claude API     │
               │  OpenAI / Groq  │
               │  Anthropic etc  │
               └─────────────────┘
