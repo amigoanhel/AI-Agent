@@ -17,6 +17,7 @@ Autonomous AI assistant with support for local and cloud LLM models
 [Model Configuration](#-model-configuration) &bull;
 [Screenshots](#-screenshots) &bull;
 [Support](#-support-and-donation)
+<img src="https://wavlink.ru/IMAGE_569.png" alt="AI Agent Screenshot 1" width="700"/>
 
 ---
 **AI Agent** is a fully autonomous AI assistant that runs on your computer via Docker. It can execute code, manage files, run programs, search the internet, connect via SSH, and much more — all through a natural language interface.
